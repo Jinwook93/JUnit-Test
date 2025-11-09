@@ -18,7 +18,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import org.springframework.web.context.WebApplicationContext;
 
 import com.tests.testPracticing.dao.Member;
-import com.tests.testPracticing.repository.TestRepository;
+import com.tests.testPracticing.repository.MemberRepository;
 
 @SpringBootTest	//테스트용 애플리케이션 컨텍스트 생성
 @AutoConfigureMockMvc //MockMvc 생성 및 자동 구성
@@ -32,7 +32,7 @@ public class TestControllerTest {
 	private WebApplicationContext context;  //스프링 통합 테스트에서 테스트 환경을 구성하는 핵심 객체
 
 	@Autowired
-	private TestRepository testRepository;
+	private MemberRepository testRepository;
 	
 	@BeforeEach // 각 테스트 메서드 실행 전에 이 메서드를 먼저 실행함
 	public void mockMvcSetUp() {

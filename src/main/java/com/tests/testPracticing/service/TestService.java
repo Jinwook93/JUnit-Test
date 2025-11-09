@@ -6,13 +6,13 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.tests.testPracticing.dao.Member;
-import com.tests.testPracticing.repository.TestRepository;
+import com.tests.testPracticing.repository.MemberRepository;
 
 @Service
 public class TestService {
 
 	@Autowired
-	TestRepository testRepository;
+	MemberRepository testRepository;
 	
 	
 	public List<Member> findMember() {
